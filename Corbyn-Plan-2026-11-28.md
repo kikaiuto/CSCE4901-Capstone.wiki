@@ -1,5 +1,7 @@
 Written Saturday 2026-11-28. The advisor meeting is Monday 2026-11-30. Sprint 3 artifacts are due **Thursday 2026-12-03, 11:59pm**, and there is no catch-up window after that.
 
+**Status 2026-11-30:** steps 1 and 2 are done; Sprint 2 is up as PR #32. Step 4 is partly done in PR #33, but `/health` turned out to be a snapshot with no history, so the chart's line still comes from a fixture. See [[Sprint 3 API Notes]] for which tasks have an endpoint.
+
 ## Today, in order
 
 ### 1. Commit the readiness files (15 min)
